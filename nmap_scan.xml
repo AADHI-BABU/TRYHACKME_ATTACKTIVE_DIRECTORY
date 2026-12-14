@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE nmaprun>
+<?xml-stylesheet href="file:///usr/share/nmap/nmap.xsl" type="text/xsl"?>
+<!-- Nmap 7.991 scan initiated Mon Dec 14 10:54:45 2026 as: /usr/lib/nmap/nmap -&#45;privileged -sV -sC -p- -oA nmap_scan 10.48.151.48 -->
+<nmaprun scanner="nmap" args="/usr/lib/nmap/nmap -&#45;privileged -sV -sC -p- -oA nmap_scan 10.48.151.48" start="1797225885" startstr="Mon Dec 14 10:54:45 2026" version="7.991" xmloutputversion="1.05">
+<scaninfo type="syn" protocol="tcp" numservices="65535" services="1-65535"/>
+<verbose level="0"/>
+<debugging level="0"/>
+<hosthint><status state="up" reason="unknown-response" reason_ttl="0"/>
+<address addr="10.48.151.48" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+</hosthint>
+<taskprogress task="SYN Stealth Scan" time="1797225971" percent="1.17" remaining="7173" etc="1797233144"/>
+<taskprogress task="SYN Stealth Scan" time="1797229387" percent="47.65" remaining="345" etc="1797229732"/>

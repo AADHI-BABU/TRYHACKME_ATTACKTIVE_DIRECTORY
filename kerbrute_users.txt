@@ -1,0 +1,28 @@
+
+    __             __               __     
+   / /_____  _____/ /_  _______  __/ /____ 
+  / //_/ _ \/ ___/ __ \/ ___/ / / / __/ _ \
+ / ,< /  __/ /  / /_/ / /  / /_/ / /_/  __/
+/_/|_|\___/_/  /_.___/_/   \__,_/\__/\___/                                        
+
+Version: dev (n/a) - 12/14/26 - Ronnie Flathers @ropnop
+
+2026/12/14 11:19:00 >  Using KDC(s):[0m
+2026/12/14 11:19:00 >  	10.48.151.48:88
+[0m
+[32m2026/12/14 11:19:00 >  [+] VALID USERNAME:	 james@spookysec.local[0m
+[32m2026/12/14 11:19:01 >  [+] VALID USERNAME:	 svc-admin@spookysec.local[0m
+[32m2026/12/14 11:19:02 >  [+] VALID USERNAME:	 James@spookysec.local[0m
+[32m2026/12/14 11:19:02 >  [+] VALID USERNAME:	 robin@spookysec.local[0m
+[32m2026/12/14 11:19:07 >  [+] VALID USERNAME:	 darkstar@spookysec.local[0m
+[32m2026/12/14 11:19:13 >  [+] VALID USERNAME:	 administrator@spookysec.local[0m
+[32m2026/12/14 11:19:29 >  [+] VALID USERNAME:	 backup@spookysec.local[0m
+[32m2026/12/14 11:19:31 >  [+] VALID USERNAME:	 paradox@spookysec.local[0m
+[32m2026/12/14 11:19:46 >  [+] VALID USERNAME:	 JAMES@spookysec.local[0m
+[32m2026/12/14 11:19:55 >  [+] VALID USERNAME:	 Robin@spookysec.local[0m
+[32m2026/12/14 11:20:38 >  [+] VALID USERNAME:	 Administrator@spookysec.local[0m
+[32m2026/12/14 11:21:58 >  [+] VALID USERNAME:	 Darkstar@spookysec.local[0m
+[32m2026/12/14 11:22:17 >  [+] VALID USERNAME:	 Paradox@spookysec.local[0m
+[32m2026/12/14 11:24:10 >  [+] VALID USERNAME:	 DARKSTAR@spookysec.local[0m
+[32m2026/12/14 11:24:31 >  [+] VALID USERNAME:	 ori@spookysec.local[0m
+[32m2026/12/14 11:25:06 >  [+] VALID USERNAME:	 ROBIN@spookysec.local[0m

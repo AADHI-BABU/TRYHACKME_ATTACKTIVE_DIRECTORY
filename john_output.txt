@@ -1,0 +1,3 @@
+Loaded 1 password hash (krb5asrep, Kerberos 5 AS-REP etype 17/18/23 [MD4 HMAC-MD5 RC4 / PBKDF2 HMAC-SHA1 AES 256/256 AVX2 8x])
+Cost 1 (etype) is 23 for all loaded hashes
+management2005[0m   ($krb5asrep$23$svc-admin@SPOOKYSEC.LOCAL[0m)     
